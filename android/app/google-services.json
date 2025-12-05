@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "198267211993",
+    "project_id": "maliapp-b92d4",
+    "storage_bucket": "maliapp-b92d4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:198267211993:android:e4cf763ce13b792f132ec8",
+        "android_client_info": {
+          "package_name": "com.example.m"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCix6V5TJ-gN4-NG7e8E8WHbwschc-oDQk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:198267211993:android:61fa598408a51b36132ec8",
+        "android_client_info": {
+          "package_name": "com.example.p"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCix6V5TJ-gN4-NG7e8E8WHbwschc-oDQk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
